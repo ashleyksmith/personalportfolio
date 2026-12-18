@@ -525,6 +525,26 @@ section:not(#hero) {
   background: rgba(255, 253, 247, 0.15);
 }
 
+.coming-soon-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--light);
+  border-radius: 8px;
+  background: rgba(255, 253, 247, 0.15);
+  color: var(--light);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.project-card .project-authors { color: var(--white); margin-bottom: 0.75rem; }
+
+.project-card .btn { display: block; width: fit-content; margin: 0 auto; }
+
 .project-card h3 { color: var(--white); }
 .project-card p  { color: var(--light); font-size: 0.9rem; margin-bottom: 1rem; }
 
